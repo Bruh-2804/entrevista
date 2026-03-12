@@ -1,0 +1,224 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Memorizar Entrevistas - Bruno</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Helvetica Neue', Arial, sans-serif;
+            background: #ffffff;
+            color: #1e2b3a;
+            line-height: 1.6;
+            padding: 40px 20px;
+        }
+
+        .container {
+            max-width: 1300px;
+            margin: 0 auto;
+        }
+
+        h1 {
+            font-size: 2.2rem;
+            font-weight: 300;
+            color: #1e3c5c;
+            text-align: center;
+            margin-bottom: 10px;
+            letter-spacing: -0.5px;
+        }
+
+        .header-sub {
+            text-align: center;
+            color: #5f7d9c;
+            border-bottom: 1px solid #eef2f6;
+            padding-bottom: 25px;
+            margin-bottom: 30px;
+            font-size: 1.1rem;
+        }
+
+        .grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 40px;
+        }
+
+        @media (max-width: 800px) {
+            .grid {
+                grid-template-columns: 1fr;
+                gap: 30px;
+            }
+        }
+
+        .entrevista {
+            background: #ffffff;
+            border: 1px solid #e2eaf0;
+            border-radius: 24px;
+            padding: 30px;
+            box-shadow: 0 5px 20px rgba(0,0,0,0.02);
+        }
+
+        .entrevista-1 .titulo {
+            color: #1e3c5c;
+            border-left: 5px solid #3a7ca5;
+        }
+
+        .entrevista-2 .titulo {
+            color: #1d5a4f;
+            border-left: 5px solid #2e8b7a;
+        }
+
+        .titulo {
+            font-size: 1.6rem;
+            font-weight: 400;
+            padding-left: 20px;
+            margin-bottom: 25px;
+        }
+
+        .subtitulo {
+            font-size: 0.9rem;
+            text-transform: uppercase;
+            letter-spacing: 1.5px;
+            color: #8a9fb0;
+            margin: 20px 0 10px 0;
+        }
+
+        .apresentacao {
+            background-color: #fafcff;
+            border-radius: 16px;
+            padding: 22px;
+            margin-bottom: 30px;
+            border: 1px solid #e7edf5;
+            font-size: 0.98rem;
+            white-space: pre-line;
+            line-height: 1.7;
+        }
+
+        .pergunta {
+            font-weight: 600;
+            font-size: 1.05rem;
+            color: #1e3a5f;
+            margin: 20px 0 8px 0;
+            padding-bottom: 3px;
+            border-bottom: 1px dotted #d0deeb;
+        }
+
+        .resposta {
+            color: #2c3e50;
+            font-size: 0.98rem;
+            margin-left: 10px;
+            padding-left: 15px;
+            border-left: 2px solid #dae3ec;
+            white-space: pre-line;
+        }
+
+        .resposta:last-of-type {
+            margin-bottom: 20px;
+        }
+
+        .destaque {
+            background-color: #f8f9fa;
+            border-radius: 12px;
+            padding: 15px;
+            margin-top: 25px;
+            font-size: 0.95rem;
+            border: 1px solid #e2e8f0;
+        }
+
+        .pill {
+            display: inline-block;
+            background-color: #f0f4f9;
+            color: #2c5778;
+            padding: 5px 14px;
+            border-radius: 40px;
+            font-size: 0.85rem;
+            margin: 3px;
+        }
+
+        .footer {
+            text-align: center;
+            margin-top: 60px;
+            color: #8099b0;
+            font-size: 0.9rem;
+            border-top: 1px solid #eef2f6;
+            padding-top: 30px;
+        }
+
+        .copy-exato {
+            background-color: #fff9e6;
+            border-left: 4px solid #f5c542;
+            padding: 10px 18px;
+            border-radius: 0 12px 12px 0;
+            margin: 15px 0;
+            font-size: 0.95rem;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>Bruno · Entrevistas</h1>
+
+        <div class="grid">
+            <!-- ENTREVISTA 1: SUPERVISOR DE ENGENHARIA -->
+            <div class="entrevista entrevista-1">
+                <div class="titulo">👨‍💼 Supervisor de Engenharia<br><span style="font-size: 1rem; color: #5f7d9c;">Desenvolvimento de Produto</span></div>
+                
+                <div class="subtitulo">APRESENTAÇÃO INICIAL</div>
+                <div class="apresentacao">
+                    Bom, meu nome é Bruno, tenho 20 anos e atualmente mor em sjc, atualmente estou cursando Engenharia de Software na etep ead. Tenho bastante interesse em tecnologia aplicada ao ambiente corporativo.<br><br>
+                    fiz cursos pelo SENAI e também treinamentos internos da Embraer voltados a qualidade, ética corporativa e proteção de dados.<br><br>
+                    Além disso eu também venho estudando áreas como programação, inteligência artificial e análise de dados.<br><br>
+                    Meu objetivo é continuar me desenvolvendo profissionalmente e contribuir com soluções que ajudem a empresa a evoluir com inovação, responsabilidade e melhoria de processos.
+                </div>
+
+                <div class="subtitulo">PERGUNTAS E RESPOSTAS</div>
+
+                <div class="pergunta">"Por que você escolheu Engenharia de Software?"</div>
+                <div class="resposta">"Sempre gostei muito de tecnologia, mas não só de usar — tipo, eu queria entender como as coisas eram construídas por trás, toda a estrutura no geral assim. E eu tenho meu sonho de algum dia fazer o meu próprio software baseado em Linux."</div>
+
+                <div class="pergunta">"Qual área da tecnologia mais te interessa?"</div>
+                <div class="resposta">"Eu curto muito a parte de desenvolvimento de software em si, e atualmente eu estou me especializando em inteligência artificial e um pouco de análise de dados."</div>
+
+                <div class="pergunta">"Você já trabalhou em algum projeto técnico?"</div>
+                <div class="resposta">"Sim, inclusive eu desenvolvi um projeto chamado DATA AI. É um site focado em análise de dados que eu fiz usando o Lovable durante o curso de informática. A ideia foi criar uma interface onde a IA ajuda a interpretar um grande volume de dados de um jeito bem mais prático."</div>
+
+                <div class="pergunta">"Como você aprende algo novo?"</div>
+                <div class="resposta">"Eu sou bem 'mão na massa'. Costumo dar uma lida rápida na teoria até entender o conceito, e depois eu já tento aplicar em algum projeto pequeno ou exercício."</div>
+
+                <div class="pergunta">"O que você faria se não soubesse resolver um problema?"</div>
+                <div class="resposta">"Primeiro, eu tento quebrar o problema em partes menores para ver onde está o erro em si. Se travar, eu tento entender o que está acontecendo e pesquiso bastante. e se eu ainda não conseguir, pergunto para alguém mais experiente;"</div>
+            </div>
+
+            <!-- ENTREVISTA 2: GERENTE DE COMPLIANCE / ESTRATÉGIA -->
+            <div class="entrevista entrevista-2">
+                <div class="titulo">⚖️ Gerente de Compliance<br><span style="font-size: 1rem; color: #5f7d9c;">Estratégia</span></div>
+                
+
+                <div class="subtitulo">PERGUNTAS E RESPOSTAS</div>
+
+                <div class="pergunta">"Onde você se vê em 5 anos?"</div>
+                <div class="resposta">"Daqui a cinco anos eu me vejo bem mais maduro profissionalmente, já com uma bagagem bem mais técnica e sólida do que quando eu entrei. Meu objetivo é estar entregando as  soluções que realmente tragam eficiência para a empresa e o time, e sempre usando a tecnologia para automatizar os processos e ajudar nas tomada de decisões estratégicas"</div>
+
+                <div class="pergunta">"o que é ética para você?"</div>
+                <div class="resposta">"Para mim, ética é fazer o que é certo, mesmo quando não tem ninguém olhando. No trabalho, vejo isso como ser transparente com o que eu estou entregando e respeitar as regras e os colegas. Não é só seguir um manual, sabe? É entender que minhas atitudes impactam o time e a empresa"</div>
+
+                <div class="pergunta">“Por que você quer trabalhar na Embraer?”</div>
+                <div class="resposta">"Eu admiro muito a Embraer por ser essa referência global, eu cresci ao lado de tios que trabalhavam e trabalham ainda e sempre fui apaixonado por ela, mas o que eu mais admiro é a cultura de excelência e ética que a gente vê no dia a dia. Para mim, a Embraer é o lugar ideal para crescer, tanto profissionalmente quanto pessoal.                </div>
+
+                <div class="pergunta">"Qual é seu ponto fraco?"</div>
+                <div class="resposta">"sendo bem sincero, eu sou um pouco tímido, principalmente em grupos muito grandes ou quando acabo de conhecer alguém. Mas eu já entendi que na nossa área a comunicação é bastante fundamental, então eu me esforço bastante para compensar isso sendo muito claro no que eu escrevo e me preparando bem antes de reuniões. É algo que eu venho trabalhando e cada vez me sinto mais à vontade"</div>
+
+                <div class="pergunta">"Por que deveríamos contratar você?"</div>
+                <div class="resposta">"Acho que porque eu sou um cara que não fica só na teoria. Eu realmente gosto de fazer as coisas e tenho muita facilidade para aprender tecnologias novas rápido. Além disso, já estou no ritmo da Embraer, já conheço a cultura e estou pronto para somar com o time entregando soluções práticas."</div>
+
+            </div>
+        </div>
+
+    </div>
+</body>
+</html>
